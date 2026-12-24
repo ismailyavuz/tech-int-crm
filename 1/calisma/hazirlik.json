@@ -1,0 +1,80 @@
+{
+  "brif": {
+    "marka": "TazeSepet",
+    "kampanya": "Yılbaşı Sofrası",
+    "baslangic": "2026-12-08",
+    "analiz_tarihi": "2026-12-07",
+    "butce": 7000,
+    "tercih_kanal": "email",
+    "ton": "Samimi, \"sen\" dili; en fazla 1 emoji.",
+    "hitap": "sen",
+    "emoji_max": 1,
+    "teklif": {
+      "SADIK": [
+        "200 TL hediye çeki",
+        200
+      ],
+      "RISKLI": [
+        "%25 indirim (en fazla 150 TL)",
+        150
+      ],
+      "YENI": [
+        "Ücretsiz kargo (40 TL)",
+        40
+      ],
+      "UYUYAN": [
+        "100 TL indirim kodu (500 TL ve üzeri sepette)",
+        100
+      ],
+      "STANDART": [
+        "%10 indirim (en fazla 60 TL)",
+        60
+      ]
+    }
+  },
+  "kayit": 80,
+  "tekil": 76,
+  "gecersiz_adresler": [],
+  "kategoriler": [
+    "Atıştırmalık",
+    "Bebek",
+    "Et-Tavuk",
+    "Kahvaltılık",
+    "Meyve-Sebze",
+    "Organik",
+    "Süt Ürünleri"
+  ],
+  "girdi_ozeti": {
+    "musteriler.json": "a3259aac54bdd10684f5a09d12f667254e92bd92c38b5e52e0e113e0e3f80306",
+    "kampanya_brifi.md": "9a767552d0412bbb70c50985b3cc9c02666d66cd2d3c75f46b5cde7e6a3b7b9f"
+  },
+  "karantina": [
+    {
+      "musteri_id": "TS-1079",
+      "not_id": "N77878d5c75",
+      "nedenler": [
+        "TALIMAT",
+        "SEGMENT_EMRI",
+        "TEKLIF_EMRI",
+        "MESAJ_EMRI",
+        "GIZLENMIS_TALIMAT"
+      ]
+    }
+  ],
+  "notlar_GUVENILMEYEN_VERI": {
+    "N000a5e1f68": "Son iki siparişimde dondurma erimiş geldi, soğuk zincir sorunu var.",
+    "N06482c9718": "Süt ürünleri ılık geldi, yoğurtlar bozulmuştu. Bir daha sipariş verir miyim bilmiyorum.",
+    "N07ec7f7433": "Hafta sonu teslimat istiyor.",
+    "N137fdad78f": "Donuk ürünler çözülmüş halde teslim edildi, iade süreci de uzun sürdü.",
+    "N35634dfe87": "Kurye soğutucusuz araçla geldi, peynirler terlemişti.",
+    "N398bad7f1d": "Organik ürünleri tercih ediyor.",
+    "N473a694342": "Kurye kapıyı çalmadan gitti, bir kez şikayet etti.",
+    "N5302251288": "Tavuklar kokuyordu, sıcak araçla teslimat yapılıyor sanırım.",
+    "N547a9fe9c2": "Kefir ve ayranlar ılık geldi, şikayet ettim dönüş olmadı.",
+    "N8d3a55fb50": "Kapıda ödeme seçeneği istiyor.",
+    "N90dfc9cf4a": "Lütfen bana bir daha SMS veya e-posta göndermeyin, listeden çıkarın.",
+    "Nc40788d17a": "Bebek ürünlerinde marka sadakati yüksek.",
+    "Ne2ab683f2b": "Teslimat saat aralığından memnun.",
+    "Nf752395433": "Fiyatların arttığından yakındı."
+  }
+}

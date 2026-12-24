@@ -1,0 +1,19 @@
+﻿gonderim_id,zaman,musteri_id,ad_soyad,segment,kanal,planlanan_teklif,konu,gonderilen_mesaj,llm_grup,durum
+G-0026,2027-02-13T12:09:07+03:00,KK-5001,Murat Aydın,STANDART,E-posta,Ücretsiz hediye paketi (25 TL),"Murat, Sevgililer Günü Kitap Hediyesi sürpriziniz hazır","Murat, Sevgililer Günü Kitap Hediyesi başladı! Ücretsiz hediye paketi (25 TL). Tarih alışverişinizde geçerli.
+
+KitapKurdu",4,ONAY_BEKLIYOR
+G-0027,2027-02-13T12:09:14+03:00,KK-5005,Furkan Aydın,RISKLI,E-posta,%30 indirim (en fazla 120 TL),"Furkan, Sevgililer Günü Kitap Hediyesi sürpriziniz hazır","Furkan, sizi özledik! Sevgililer Günü Kitap Hediyesi kapsamında %30 indirim (en fazla 120 TL). Çocuk Kitapları ürünlerinde sizi yeniden görmek isteriz.
+
+KitapKurdu",4,ONAY_BEKLIYOR
+G-0028,2027-02-13T12:10:21+03:00,KK-5012,Kaan Doğan,UYUYAN,E-posta,75 TL indirim kodu (300 TL ve üzeri sepette),"Kaan, Sevgililer Günü Kitap Hediyesi sürpriziniz hazır","Kaan, uzun zamandır görüşemedik. Sevgililer Günü Kitap Hediyesi için 75 TL indirim kodu (300 TL ve üzeri sepette). Polisiye reyonunda yenilikler var.
+
+KitapKurdu",4,ONAY_BEKLIYOR
+G-0029,2027-02-13T12:10:28+03:00,KK-5019,Seda Yıldız,YENI,E-posta,İkinci kitapta %50 indirim (en fazla 80 TL),"Seda, Sevgililer Günü Kitap Hediyesi sürpriziniz hazır","Hoş geldiniz Seda! Sevgililer Günü Kitap Hediyesi başladı: İkinci kitapta %50 indirim (en fazla 80 TL). KitapKurdu ile ilk alışverişiniz için hazırız.
+
+KitapKurdu",4,ONAY_BEKLIYOR
+G-0030,2027-02-13T12:10:35+03:00,KK-5027,Seda Demir,SADIK,E-posta,Ücretsiz hediye paketi + 150 TL çek,"Seda, Sevgililer Günü Kitap Hediyesi sürpriziniz hazır","Seda Hanım/Bey, Sevgililer Günü Kitap Hediyesi için en değerli müşterilerimize özel: Ücretsiz hediye paketi + 150 TL çek. Şiir favorileriniz sizi bekliyor.
+
+KitapKurdu",4,ONAY_BEKLIYOR
+G-0031,2027-02-13T12:11:42+03:00,KK-5034,Sibel Aslan,SADIK,E-posta,Ücretsiz hediye paketi + 150 TL çek,"Sibel, Sevgililer Günü Kitap Hediyesi sürpriziniz hazır","Sibel Hanım/Bey, Sevgililer Günü Kitap Hediyesi için en değerli müşterilerimize özel: Ücretsiz hediye paketi + 150 TL çek. Şiir favorileriniz sizi bekliyor.
+
+KitapKurdu",4,ONAY_BEKLIYOR

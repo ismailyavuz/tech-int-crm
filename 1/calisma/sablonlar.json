@@ -1,0 +1,32 @@
+{
+  "kategori_cumlesi": " Favori kategorin seni bekliyor: {kategori}.",
+  "sms": {
+    "SADIK": "{marka}: {ad}, iyi ki varsın! Yılbaşı Sofrası için sana özel {teklif}.",
+    "RISKLI": "{marka}: {ad}, seni özledik! Yılbaşı Sofrası'nda sana özel {teklif}.",
+    "YENI": "{marka}: {ad}, aramıza hoş geldin! Yılbaşı Sofrası'nda sana özel {teklif}.",
+    "UYUYAN": "{marka}: {ad}, uzun zaman oldu! Yılbaşı Sofrası'nda sana {teklif}.",
+    "STANDART": "{marka}: {ad}, Yılbaşı Sofrası başladı! Sana özel {teklif}."
+  },
+  "eposta": {
+    "SADIK": {
+      "konu": "{ad}, Yılbaşı Sofrası hediyen hazır",
+      "mesaj": "Merhaba {ad}, sofranı uzun zamandır bizimle kurduğun için teşekkür ederiz. Yılbaşı Sofrası kampanyamızda sana özel teklifin: {teklif}.{kategori_cumlesi} Mutlu yıllar! 🎄"
+    },
+    "RISKLI": {
+      "konu": "{ad}, seni özledik: Yılbaşı Sofrası'nda sana özel indirim",
+      "mesaj": "Merhaba {ad}, bir süredir görüşemedik, seni özledik. Yılbaşı Sofrası kampanyamızda sana özel teklifin: {teklif}.{kategori_cumlesi} Tekrar bekleriz! 🎄"
+    },
+    "YENI": {
+      "konu": "Hoş geldin {ad}, kargon bizden",
+      "mesaj": "Merhaba {ad}, TazeSepet'e hoş geldin! Yılbaşı Sofrası kampanyamızda sana özel teklifin: {teklif}.{kategori_cumlesi} İyi alışverişler! 🎄"
+    },
+    "UYUYAN": {
+      "konu": "{ad}, Yılbaşı Sofrası için sana {teklif_kisa}",
+      "mesaj": "Merhaba {ad}, uzun zamandır görüşemedik. Yılbaşı Sofrası kampanyamızda sana özel teklifin: {teklif}.{kategori_cumlesi} Seni yeniden görmek isteriz! 🎄"
+    },
+    "STANDART": {
+      "konu": "{ad}, Yılbaşı Sofrası'nda sana {teklif_kisa}",
+      "mesaj": "Merhaba {ad}, Yılbaşı Sofrası kampanyamız başladı. Sana özel teklifin: {teklif}.{kategori_cumlesi} Afiyet olsun! 🎄"
+    }
+  }
+}

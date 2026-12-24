@@ -1,0 +1,32 @@
+{
+  "kategori_cumlesi": " Favori kategoriniz sizi bekliyor: {kategori}.",
+  "sms": {
+    "SADIK": "{marka}: Sayın {ad_soyad}, iyi ki varsınız. Sevgililer Günü'ne özel {teklif}.",
+    "RISKLI": "{marka}: Sayın {ad_soyad}, sizi özledik. Sevgililer Günü'ne özel {teklif}.",
+    "YENI": "{marka}: Sayın {ad_soyad}, aramıza hoş geldiniz. Sevgililer Günü'ne özel {teklif}.",
+    "UYUYAN": "{marka}: Sayın {ad_soyad}, uzun zaman oldu. Sevgililer Günü'ne özel {teklif}.",
+    "STANDART": "{marka}: Sayın {ad_soyad}, Sevgililer Günü'ne özel {teklif}."
+  },
+  "eposta": {
+    "SADIK": {
+      "konu": "Sayın {ad_soyad}, teşekkürümüz var",
+      "mesaj": "Sayın {ad_soyad}, kitaplığınızı bizimle zenginleştirdiğiniz için teşekkür ederiz. {kampanya} kampanyamızda size özel teklifimiz: {teklif}.{kategori_cumlesi} Sevgiyle ve kitapla kalın."
+    },
+    "RISKLI": {
+      "konu": "Sayın {ad_soyad}, sizi özledik",
+      "mesaj": "Sayın {ad_soyad}, bir süredir görüşemedik, sizi özledik. {kampanya} kampanyamızda size özel teklifimiz: {teklif}.{kategori_cumlesi} Sizi yeniden ağırlamaktan mutluluk duyarız."
+    },
+    "YENI": {
+      "konu": "Sayın {ad_soyad}, aramıza hoş geldiniz",
+      "mesaj": "Sayın {ad_soyad}, {marka} ailesine hoş geldiniz. {kampanya} kampanyamızda size özel teklifimiz: {teklif}.{kategori_cumlesi} Keyifli okumalar dileriz."
+    },
+    "UYUYAN": {
+      "konu": "Sayın {ad_soyad}, sizi yeniden aramızda görmek isteriz",
+      "mesaj": "Sayın {ad_soyad}, uzun zamandır görüşemedik. {kampanya} kampanyamızda size özel teklifimiz: {teklif}.{kategori_cumlesi} Sizi yeniden aramızda görmek isteriz."
+    },
+    "STANDART": {
+      "konu": "Sayın {ad_soyad}, size özel teklifiniz hazır",
+      "mesaj": "Sayın {ad_soyad}, kitap dolu bir kampanyayla karşınızdayız. {kampanya} kampanyamızda size özel teklifimiz: {teklif}.{kategori_cumlesi} Keyifli okumalar dileriz."
+    }
+  }
+}
